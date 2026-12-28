@@ -16,3 +16,7 @@ Then open http://localhost:4004/purchaseorders/webapp/index.html
 
 ## Test it
     npm test
+
+## Screenshots
+![procurement-home-page](screenshots/01_Procurement-home-page.png)
+![powerbi-dashboard](screenshots/02_power-bi.png)
